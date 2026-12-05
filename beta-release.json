@@ -1,0 +1,8 @@
+{
+  "appId": "com.guvercinsimulatoru.game",
+  "channel": "testflight",
+  "available": false,
+  "version": "1.5.0",
+  "build": 5,
+  "notes": "Yeni telefon/tablet ve dokunmatik düzeltmeleri. Beta dağıtımı doğrulanmadan güncelleme teklifi etkinleşmez."
+}
